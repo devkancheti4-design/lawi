@@ -1,0 +1,136 @@
+skill genre
+cat Category:Computer and video game genres
+cat Category:Science fiction genres
+cat Category:American styles of music
+cat Category:Database management systems
+cat Category:Graphical user interface
+cat Category:Literary genres
+split 3
+lane 0 0
+lane 1 ((x & 1) - (x & ((x >> 1) >> 1)))
+lane 2 0
+lane 3 ((x & (1 - ((x >> 1) >> 1))) - (x - (x & ((int)((unsigned)((1 - x)) >> 4)))))
+lane 4 ((x & (1 - ((x >> 1) >> 1))) - (x - (x & ((int)((unsigned)((1 - x)) >> 4)))))
+lane 5 0
+lane 6 ((x & 1) - (x & ((x >> 1) >> 1)))
+lane 7 0
+lane 8 0
+lane 9 0
+lane 10 0
+lane 11 0
+lane 12 0
+lane 13 0
+lane 14 0
+lane 15 0
+lane 16 0
+lane 17 0
+lane 18 0
+lane 19 ((x & (1 - ((x >> 1) >> 1))) - (x - (x & ((int)((unsigned)((1 - x)) >> 4)))))
+lane 20 ((x & (1 - ((x >> 1) >> 1))) - (x - (x & ((int)((unsigned)((1 - x)) >> 4)))))
+lane 21 0
+lane 22 ((x & (1 - ((x >> 1) >> 1))) - (x - (x & ((int)((unsigned)((1 - x)) >> 4)))))
+lane 23 0
+lane 24 0
+lane 25 0
+lane 26 0
+lane 27 0
+lane 28 0
+lane 29 0
+lane 30 0
+lane 31 0
+lane 32 0
+lane 33 (x - (x & ((int)((unsigned)((1 - x)) >> 4))))
+lane 34 0
+lane 35 ((x & (1 - ((x >> 1) >> 1))) - (x - (x & ((int)((unsigned)((1 - x)) >> 4)))))
+lane 36 0
+lane 37 0
+lane 38 0
+lane 39 0
+lane 40 0
+lane 41 0
+lane 42 0
+lane 43 0
+lane 44 0
+lane 45 0
+lane 46 0
+lane 47 0
+lane 48 0
+lane 49 0
+lane 50 0
+lane 51 ((x & (1 - ((x >> 1) >> 1))) - (x - (x & ((int)((unsigned)((1 - x)) >> 4)))))
+lane 52 0
+lane 53 0
+lane 54 0
+lane 55 0
+lane 56 0
+lane 57 0
+lane 58 0
+lane 59 0
+lane 60 0
+lane 61 0
+lane 62 0
+lane 63 0
+lane 64 0
+lane 65 0
+lane 66 0
+lane 67 0
+lane 68 0
+lane 69 0
+lane 70 0
+lane 71 0
+lane 72 0
+lane 73 0
+lane 74 0
+lane 75 0
+lane 76 0
+lane 77 0
+lane 78 0
+lane 79 0
+lane 80 (x & ((x >> 1) >> 1))
+lane 81 0
+lane 82 (x & ((int)((unsigned)((x + (x + x))) >> 4)))
+lane 83 0
+lane 84 (x & ((x >> 1) >> 1))
+lane 85 ((x & (x + (1 & (x >> 1)))) - (x & (x - ((int)((unsigned)((1 - x)) >> 4)))))
+lane 86 0
+lane 87 (x & ((x >> 1) >> 1))
+lane 88 ((x & (x + (1 & (x >> 1)))) - (x & (x - ((int)((unsigned)((1 - x)) >> 4)))))
+lane 89 0
+lane 90 0
+lane 91 0
+lane 92 0
+lane 93 0
+lane 94 0
+lane 95 0
+lane 96 (x & ((x >> 1) >> 1))
+lane 97 0
+lane 98 0
+lane 99 ((x & (x + (1 & (x >> 1)))) - (x & (x - ((int)((unsigned)((1 - x)) >> 4)))))
+lane 100 (x & ((x >> 1) >> 1))
+lane 101 (x & ((x >> 1) >> 1))
+lane 102 (x & ((x >> 1) >> 1))
+lane 103 (x & ((x >> 1) >> 1))
+lane 104 0
+lane 105 0
+lane 106 0
+lane 107 0
+lane 108 0
+lane 109 0
+lane 110 0
+lane 111 0
+lane 112 ((x & (x + (1 & (x >> 1)))) - (x & (x - ((int)((unsigned)((1 - x)) >> 4)))))
+lane 113 0
+lane 114 0
+lane 115 0
+lane 116 (x & ((int)((unsigned)((x + (x + x))) >> 4)))
+lane 117 0
+lane 118 0
+lane 119 ((x & (x + (1 & (x >> 1)))) - (x & (x - ((int)((unsigned)((1 - x)) >> 4)))))
+lane 120 0
+lane 121 0
+lane 122 0
+lane 123 0
+lane 124 0
+lane 125 0
+lane 126 0
+lane 127 0

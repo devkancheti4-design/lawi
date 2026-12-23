@@ -1,0 +1,5774 @@
+{
+"country": {
+"tune": [
+[
+"Acadia University",
+"Canada"
+],
+[
+"Aidi",
+"Morocco"
+],
+[
+"Akita Inu",
+"Japan"
+],
+[
+"Alfred Deakin",
+"Australia"
+],
+[
+"Anders Fogh Rasmussen",
+"Denmark"
+],
+[
+"Andrew Fisher",
+"Australia"
+],
+[
+"Are You Being Served?",
+"United Kingdom"
+],
+[
+"Arthur Fadden",
+"Australia"
+],
+[
+"Auckland University of Technology",
+"New Zealand"
+],
+[
+"Australian National University",
+"Australia"
+],
+[
+"Barak Armored Brigade",
+"Israel"
+],
+[
+"Barbet (dog)",
+"France"
+],
+[
+"Basenji",
+"Democratic Republic of the Congo"
+],
+[
+"Basset Hound",
+"France"
+],
+[
+"Beagle",
+"United Kingdom"
+],
+[
+"Beauceron",
+"France"
+],
+[
+"Ben Chifley",
+"Australia"
+],
+[
+"Billy Hughes",
+"Australia"
+],
+[
+"Birla Institute of Technology and Science",
+"India"
+],
+[
+"Blackadder",
+"United Kingdom"
+],
+[
+"Bob Hawke",
+"Australia"
+],
+[
+"Brass Eye",
+"United Kingdom"
+],
+[
+"Brian Mulroney",
+"Canada"
+],
+[
+"Bulldog",
+"England"
+],
+[
+"Carleton University",
+"Canada"
+],
+[
+"Chinese Crested Dog",
+"China"
+],
+[
+"Clumber Spaniel",
+"United Kingdom"
+],
+[
+"Countdown (game show)",
+"United Kingdom"
+],
+[
+"Crowded House",
+"Australia"
+],
+[
+"Deerhound",
+"Scotland"
+],
+[
+"Doctor Who",
+"United Kingdom"
+],
+[
+"Doctors",
+"United Kingdom"
+],
+[
+"Earle Page",
+"Australia"
+],
+[
+"EastEnders",
+"United Kingdom"
+],
+[
+"Emerson, Lake & Palmer",
+"England"
+],
+[
+"English Setter",
+"United Kingdom"
+],
+[
+"Family Affairs",
+"United Kingdom"
+],
+[
+"Farscape",
+"Australia"
+],
+[
+"Fawlty Towers",
+"United Kingdom"
+],
+[
+"Football World Cup 1934",
+"Italy"
+],
+[
+"Football World Cup 2006",
+"Germany"
+],
+[
+"Football World Cup 2010",
+"South Africa"
+],
+[
+"Frank Forde",
+"Australia"
+],
+[
+"Galgo Espa\u00f1ol",
+"Spain"
+],
+[
+"German Shepherd Dog",
+"Germany"
+],
+[
+"Ghent University",
+"Belgium"
+],
+[
+"Golden Retriever",
+"United Kingdom"
+],
+[
+"Gough Whitlam",
+"Australia"
+],
+[
+"Great Dane",
+"Germany"
+],
+[
+"Harold Holt",
+"Australia"
+],
+[
+"Have I Got News For You",
+"United Kingdom"
+],
+[
+"Humboldt University of Berlin",
+"Germany"
+],
+[
+"Indian Institute of Science",
+"India"
+],
+[
+"Indian Institute of Technology, Kanpur",
+"India"
+],
+[
+"Indian Institute of Technology, Kharagpur",
+"India"
+],
+[
+"Irish Wolfhound",
+"Ireland"
+],
+[
+"Italian Greyhound",
+"Italy"
+],
+[
+"James Scullin",
+"Australia"
+],
+[
+"John Curtin",
+"Australia"
+],
+[
+"John Diefenbaker",
+"Canada"
+],
+[
+"John Thompson (politician)",
+"Canada"
+],
+[
+"John Turner",
+"Canada"
+],
+[
+"Joseph Lyons",
+"Australia"
+],
+[
+"Keele University",
+"United Kingdom"
+],
+[
+"Keeping Up Appearances",
+"United Kingdom"
+],
+[
+"Kim Campbell",
+"Canada"
+],
+[
+"Komondor",
+"Hungary"
+],
+[
+"La Grande Arm\u00e9e",
+"France"
+],
+[
+"Last of the Summer Wine",
+"United Kingdom"
+],
+[
+"Louis St. Laurent",
+"Canada"
+],
+[
+"Lund University",
+"Sweden"
+],
+[
+"Maaya Sakamoto",
+"Japan"
+],
+[
+"Mackenzie Bowell",
+"Canada"
+],
+[
+"Mudi",
+"Hungary"
+],
+[
+"Nature (journal)",
+"United Kingdom"
+],
+[
+"Number 96 (TV series)",
+"Australia"
+],
+[
+"Odense University",
+"Denmark"
+],
+[
+"One Foot in the Grave",
+"United Kingdom"
+],
+[
+"Open University",
+"United Kingdom"
+],
+[
+"Patterdale Terrier",
+"England"
+],
+[
+"Paul Keating",
+"Australia"
+],
+[
+"Pharaoh Hound",
+"Malta"
+],
+[
+"Poul Nyrup Rasmussen",
+"Denmark"
+],
+[
+"Press Gang",
+"United Kingdom"
+],
+[
+"Prisoner (TV series)",
+"Australia"
+],
+[
+"Pyrenean Mountain Dog",
+"France"
+],
+[
+"Robert Borden",
+"Canada"
+],
+[
+"Robert Menzies",
+"Australia"
+],
+[
+"Royal Canadian Air Farce",
+"Canada"
+],
+[
+"Royal Welch Fusiliers",
+"United Kingdom"
+],
+[
+"Schipperke",
+"Belgium"
+],
+[
+"Seoul National University",
+"South Korea"
+],
+[
+"Seppala Siberian Sleddog",
+"Canada"
+],
+[
+"Serbian Hound",
+"Serbia and Montenegro"
+],
+[
+"Shiba Inu",
+"Japan"
+],
+[
+"Space: 1999",
+"United Kingdom"
+],
+[
+"Stanley Bruce",
+"Australia"
+],
+[
+"Survivors",
+"United Kingdom"
+],
+[
+"Swedish University of Agricultural Sciences",
+"Sweden"
+],
+[
+"The Good Life",
+"United Kingdom"
+],
+[
+"The Spy Who Came in from the Cold",
+"United Kingdom"
+],
+[
+"The Vision of Escaflowne",
+"Japan"
+],
+[
+"The Young Doctors",
+"Australia"
+],
+[
+"Thunderbirds (TV series)",
+"United Kingdom"
+],
+[
+"To the Manor Born",
+"United Kingdom"
+],
+[
+"University of Auckland",
+"New Zealand"
+],
+[
+"University of Canterbury",
+"New Zealand"
+],
+[
+"University of East Anglia",
+"United Kingdom"
+],
+[
+"University of Manchester",
+"United Kingdom"
+],
+[
+"University of New Brunswick",
+"Canada"
+],
+[
+"University of Newcastle upon Tyne",
+"United Kingdom"
+],
+[
+"University of Otago",
+"New Zealand"
+],
+[
+"University of Ottawa",
+"Canada"
+],
+[
+"University of Salford",
+"United Kingdom"
+],
+[
+"University of Sheffield",
+"United Kingdom"
+],
+[
+"University of Sussex",
+"United Kingdom"
+],
+[
+"University of Tehran",
+"Iran"
+],
+[
+"University of Tokyo",
+"Japan"
+],
+[
+"University of Toronto",
+"Canada"
+],
+[
+"University of Waikato",
+"New Zealand"
+],
+[
+"University of Wales, Swansea",
+"United Kingdom"
+],
+[
+"Victoria University of Wellington",
+"New Zealand"
+],
+[
+"Wilfrid Laurier",
+"Canada"
+],
+[
+"William Lyon Mackenzie King",
+"Canada"
+],
+[
+"William McMahon",
+"Australia"
+],
+[
+"William Petty, 2nd Earl of Shelburne",
+"Great Britain"
+]
+],
+"test": [
+[
+"Affenpinscher",
+"Germany"
+],
+[
+"Afghan Hound",
+"Afghanistan"
+],
+[
+"Alexander Mackenzie",
+"Canada"
+],
+[
+"Arthur Meighen",
+"Canada"
+],
+[
+"Aston University",
+"United Kingdom"
+],
+[
+"Australian Kelpie",
+"Australia"
+],
+[
+"Azawakh",
+"Mali"
+],
+[
+"Bernese Mountain Dog",
+"Switzerland"
+],
+[
+"Black Watch",
+"United Kingdom"
+],
+[
+"Blake's 7",
+"United Kingdom"
+],
+[
+"Boerboel",
+"South Africa"
+],
+[
+"Border Collie",
+"United Kingdom"
+],
+[
+"Borzoi",
+"Russia"
+],
+[
+"Boxer (dog)",
+"Germany"
+],
+[
+"Brunel University",
+"United Kingdom"
+],
+[
+"Bullmastiff",
+"United Kingdom"
+],
+[
+"Charles Tupper",
+"Canada"
+],
+[
+"Chow Chow",
+"China"
+],
+[
+"Coronation Street",
+"United Kingdom"
+],
+[
+"Count Camillo Benso di Cavour",
+"Italy"
+],
+[
+"Dachshund",
+"Germany"
+],
+[
+"Dad's Army",
+"United Kingdom"
+],
+[
+"De La Salle University",
+"Philippines"
+],
+[
+"Durham University",
+"England"
+],
+[
+"Edmund Barton",
+"Australia"
+],
+[
+"Excel Saga",
+"Japan"
+],
+[
+"Flat-Coated Retriever",
+"United Kingdom"
+],
+[
+"Flying Tigers",
+"Republic of China"
+],
+[
+"Football World Cup 1978",
+"Argentina"
+],
+[
+"George Reid (Australian politician)",
+"Australia"
+],
+[
+"Gordon Setter",
+"United Kingdom"
+],
+[
+"Home and Away",
+"Australia"
+],
+[
+"Hungarian Vizsla",
+"Hungary"
+],
+[
+"Ibizan Hound",
+"Spain"
+],
+[
+"Icelandic Sheepdog",
+"Iceland"
+],
+[
+"Indian Institute of Technology, Roorkee",
+"India"
+],
+[
+"Jack Russell Terrier",
+"England"
+],
+[
+"Jean Chr\u00e9tien",
+"Canada"
+],
+[
+"Joe Clark",
+"Canada"
+],
+[
+"John A. Macdonald",
+"Canada"
+],
+[
+"John Abbott",
+"Canada"
+],
+[
+"John Christian Watson",
+"Australia"
+],
+[
+"John Gorton",
+"Australia"
+],
+[
+"John Howard",
+"Australia"
+],
+[
+"John McEwen",
+"Australia"
+],
+[
+"Kuvasz",
+"Hungary"
+],
+[
+"Lancaster University",
+"United Kingdom"
+],
+[
+"Lester B. Pearson",
+"Canada"
+],
+[
+"Lincoln University, New Zealand",
+"New Zealand"
+],
+[
+"Manchester Metropolitan University",
+"United Kingdom"
+],
+[
+"Massey University",
+"New Zealand"
+],
+[
+"McGill University",
+"Canada"
+],
+[
+"Melanie Brown",
+"United Kingdom"
+],
+[
+"Neighbours",
+"Australia"
+],
+[
+"No Angels",
+"Germany"
+],
+[
+"Only Fools and Horses",
+"United Kingdom"
+],
+[
+"Papillon (dog)",
+"France"
+],
+[
+"Paul Martin",
+"Canada"
+],
+[
+"Peking University",
+"China"
+],
+[
+"Pierre Trudeau",
+"Canada"
+],
+[
+"Pudelpointer",
+"Germany"
+],
+[
+"Queen's University",
+"Canada"
+],
+[
+"Red Dwarf",
+"United Kingdom"
+],
+[
+"Richard Bedford Bennett, 1st Viscount Bennett",
+"Canada"
+],
+[
+"Robin of Sherwood",
+"United Kingdom"
+],
+[
+"Rottweiler",
+"Germany"
+],
+[
+"Ruprecht Karl University of Heidelberg",
+"Germany"
+],
+[
+"Saluki",
+"Middle East"
+],
+[
+"Samoyed (dog)",
+"Russia"
+],
+[
+"Scottish Terrier",
+"Scotland"
+],
+[
+"Serbian Mountain Hound",
+"Serbia and Montenegro"
+],
+[
+"Serbian Tricolour Hound",
+"Serbia and Montenegro"
+],
+[
+"Serial Experiments Lain",
+"Japan"
+],
+[
+"Shetland Sheepdog",
+"Scotland"
+],
+[
+"Shih Tzu",
+"China"
+],
+[
+"Sin\u00e9ad O'Connor",
+"Ireland"
+],
+[
+"Slayers",
+"Japan"
+],
+[
+"Sloughi",
+"Morocco"
+],
+[
+"Solidarity",
+"Poland"
+],
+[
+"St. Michael's College School",
+"Canada"
+],
+[
+"Staffordshire Bull Terrier",
+"United Kingdom"
+],
+[
+"Stephen Harper",
+"Canada"
+],
+[
+"Stockholm University",
+"Sweden"
+],
+[
+"Swedish Vallhund",
+"Sweden"
+],
+[
+"The Bill",
+"United Kingdom"
+],
+[
+"The Count of Monte Cristo",
+"France"
+],
+[
+"The League of Gentlemen (comedy)",
+"United Kingdom"
+],
+[
+"This Hour Has 22 Minutes",
+"Canada"
+],
+[
+"Thomas the Tank Engine and Friends",
+"United Kingdom"
+],
+[
+"University of Exeter",
+"United Kingdom"
+],
+[
+"University of Kent",
+"United Kingdom"
+],
+[
+"University of Manitoba",
+"Canada"
+],
+[
+"University of Oxford",
+"United Kingdom"
+],
+[
+"University of Warwick",
+"United Kingdom"
+],
+[
+"University of Waterloo",
+"Canada"
+],
+[
+"University of Western Ontario",
+"Canada"
+],
+[
+"University of York",
+"United Kingdom"
+],
+[
+"University of the West of England",
+"United Kingdom"
+],
+[
+"Upper Canada College",
+"Canada"
+],
+[
+"Uppsala University",
+"Sweden"
+],
+[
+"Van Morrison",
+"United Kingdom"
+],
+[
+"Whippet",
+"England"
+],
+[
+"William Cavendish-Bentinck, 3rd Duke of Portland",
+"Great Britain"
+],
+[
+"York University",
+"Canada"
+],
+[
+"You Can't Do That on Television",
+"Canada"
+],
+[
+"\u00c5bo Akademi University",
+"Finland"
+],
+[
+"\u00c9cole Polytechnique de Montr\u00e9al",
+"Canada"
+]
+]
+},
+"language": {
+"tune": [
+[
+"A Double Life",
+"English"
+],
+[
+"A Fish Called Wanda",
+"English"
+],
+[
+"A Hatful of Rain",
+"English"
+],
+[
+"A Letter to Three Wives",
+"English language"
+],
+[
+"A Man for All Seasons",
+"English"
+],
+[
+"A Scanner Darkly",
+"English"
+],
+[
+"Adaptation.",
+"English"
+],
+[
+"Affliction (film)",
+"English"
+],
+[
+"Aguirre, the Wrath of God",
+"German"
+],
+[
+"Alfie",
+"English"
+],
+[
+"America's Sweethearts",
+"English language"
+],
+[
+"American Movie",
+"English language"
+],
+[
+"Am\u00e9lie",
+"French"
+],
+[
+"Anastasia (1997 film)",
+"English"
+],
+[
+"Anatomy of a Murder",
+"English"
+],
+[
+"Anchors Aweigh (film)",
+"English"
+],
+[
+"Attack of the Killer Tomatoes",
+"English"
+],
+[
+"Bad Day at Black Rock",
+"English"
+],
+[
+"Badlands (film)",
+"English"
+],
+[
+"Ball of Fire",
+"English"
+],
+[
+"Bamboozled",
+"English language"
+],
+[
+"Barton Fink",
+"English"
+],
+[
+"Billion-Dollar Brain",
+"English"
+],
+[
+"Billy Liar",
+"English"
+],
+[
+"Black Narcissus",
+"English"
+],
+[
+"Bonnie and Clyde (film)",
+"English"
+],
+[
+"Bound (film)",
+"English language"
+],
+[
+"Boxing Helena",
+"English"
+],
+[
+"Bride of Frankenstein",
+"English"
+],
+[
+"Bring Me the Head of Alfredo Garcia",
+"English"
+],
+[
+"Chariots of Fire",
+"English"
+],
+[
+"Charlie's Angels: Full Throttle",
+"English language"
+],
+[
+"Coal Miner's Daughter",
+"English"
+],
+[
+"Courage Under Fire",
+"English"
+],
+[
+"Creature from the Black Lagoon",
+"English"
+],
+[
+"D.O.A. (1950 film)",
+"English"
+],
+[
+"Dancer in the Dark",
+"English language"
+],
+[
+"Dark Victory",
+"English language"
+],
+[
+"Dawn of the Dead (1978 film)",
+"English language"
+],
+[
+"Day of the Dead (film)",
+"English language"
+],
+[
+"Days of Wine and Roses (film)",
+"English"
+],
+[
+"Dead Man",
+"English language"
+],
+[
+"Dead Man Walking",
+"English"
+],
+[
+"Death Becomes Her",
+"English"
+],
+[
+"Destry Rides Again",
+"English"
+],
+[
+"Dirty Harry",
+"English"
+],
+[
+"Do the Right Thing",
+"English"
+],
+[
+"Doctor Dolittle (film)",
+"English"
+],
+[
+"Dog Day Afternoon",
+"English language"
+],
+[
+"Driving Miss Daisy",
+"English language"
+],
+[
+"Drugstore Cowboy",
+"English"
+],
+[
+"Duck Soup",
+"English"
+],
+[
+"DuckTales the Movie: Treasure of the Lost Lamp",
+"English language"
+],
+[
+"Edward Scissorhands",
+"English"
+],
+[
+"Event Horizon",
+"English language"
+],
+[
+"Five Easy Pieces",
+"English language"
+],
+[
+"Force of Evil",
+"English"
+],
+[
+"Forever Amber",
+"English"
+],
+[
+"Forrest Gump",
+"English language"
+],
+[
+"From Here to Eternity",
+"English"
+],
+[
+"Gangs of New York",
+"English language"
+],
+[
+"Gentleman's Agreement",
+"English"
+],
+[
+"Get Carter",
+"English"
+],
+[
+"Good Morning, Vietnam",
+"English language"
+],
+[
+"Gunga Din",
+"English language"
+],
+[
+"Halloween (film)",
+"English language"
+],
+[
+"His Girl Friday",
+"English language"
+],
+[
+"Holiday Inn (film)",
+"English"
+],
+[
+"Home Alone",
+"English language"
+],
+[
+"How Green Was My Valley",
+"English"
+],
+[
+"Intolerance (film)",
+"English"
+],
+[
+"Jason and the Argonauts (film)",
+"English language"
+],
+[
+"Joe Versus the Volcano",
+"English"
+],
+[
+"L'homme du train",
+"French"
+],
+[
+"Lady and the Tramp",
+"English"
+],
+[
+"Leave Her to Heaven",
+"English"
+],
+[
+"Lust for Life (film)",
+"English"
+],
+[
+"Marathon Man",
+"English language"
+],
+[
+"Miracle on 34th Street",
+"English"
+],
+[
+"Mister Roberts",
+"English language"
+],
+[
+"Mona Lisa (film)",
+"English"
+],
+[
+"Mulan",
+"English"
+],
+[
+"My Darling Clementine",
+"English"
+],
+[
+"Nature (journal)",
+"English"
+],
+[
+"No Logo",
+"English"
+],
+[
+"Now, Voyager",
+"English language"
+],
+[
+"O Brother, Where Art Thou?",
+"English"
+],
+[
+"Ocean's Eleven (1960 film)",
+"English"
+],
+[
+"On the Beach",
+"English"
+],
+[
+"Out of Africa",
+"English"
+],
+[
+"Pillow Talk",
+"English language"
+],
+[
+"Reuben, Reuben",
+"English language"
+],
+[
+"Ride the High Country",
+"English language"
+],
+[
+"Ridicule",
+"French"
+],
+[
+"Ronin (film)",
+"English"
+],
+[
+"Russian Ark",
+"Russian language"
+],
+[
+"Saturday Night Fever",
+"English language"
+],
+[
+"Scared to Death",
+"English"
+],
+[
+"Scary Movie",
+"English language"
+],
+[
+"Science (journal)",
+"English language"
+],
+[
+"Seance on a Wet Afternoon",
+"English language"
+],
+[
+"Seven Days in May",
+"English"
+],
+[
+"Sexy Beast",
+"English language"
+],
+[
+"Shiri (film)",
+"Korean language"
+],
+[
+"Silkwood",
+"English"
+],
+[
+"Sleuth (film)",
+"English"
+],
+[
+"Space Jam",
+"English language"
+],
+[
+"Stage Door",
+"English language"
+],
+[
+"Straw Dogs",
+"English language"
+],
+[
+"Sudden Fear",
+"English"
+],
+[
+"Sunrise at Campobello",
+"English"
+],
+[
+"Sweet Smell of Success",
+"English language"
+],
+[
+"THX 1138",
+"English"
+],
+[
+"The Adventures of Baron Munchausen",
+"English"
+],
+[
+"The Battle of the River Plate (film)",
+"English"
+],
+[
+"The Big Red One",
+"English"
+],
+[
+"The Birdcage",
+"English language"
+],
+[
+"The Bishop's Wife",
+"English"
+],
+[
+"The China Syndrome",
+"English"
+],
+[
+"The Collector",
+"English"
+],
+[
+"The Farmer's Daughter",
+"English"
+],
+[
+"The Firm (film)",
+"English language"
+],
+[
+"The Hound of the Baskervilles",
+"English language"
+],
+[
+"The Illuminatus! Trilogy",
+"English"
+],
+[
+"The Jolson Story",
+"English"
+],
+[
+"The Last Emperor",
+"English"
+],
+[
+"The Lion in Winter",
+"English language"
+],
+[
+"The Lord of the Rings: The Fellowship of the Ring (film)",
+"English"
+],
+[
+"The Lost Weekend",
+"English"
+],
+[
+"The Majestic",
+"English language"
+],
+[
+"The Man Who Fell to Earth",
+"English"
+],
+[
+"The Man with the Golden Arm",
+"English language"
+],
+[
+"The Manchurian Candidate",
+"English"
+],
+[
+"The Matrix Reloaded",
+"English"
+],
+[
+"The Miracle of Morgan's Creek",
+"English"
+],
+[
+"The Mummy (1932 film)",
+"English"
+],
+[
+"The Mummy (1999 film)",
+"English language"
+],
+[
+"The Negotiator",
+"English"
+],
+[
+"The Outlaw Josey Wales",
+"English language"
+],
+[
+"The Ox-Bow Incident",
+"English language"
+],
+[
+"The Patriot (2000 film)",
+"English"
+],
+[
+"The Red Shoes (film)",
+"English"
+],
+[
+"The Score (film)",
+"English"
+],
+[
+"The Song Remains the Same (film)",
+"English language"
+],
+[
+"The Spy Who Came in from the Cold",
+"English"
+],
+[
+"The Ten Commandments (1956 film)",
+"English"
+],
+[
+"The Urethra Chronicles II: Harder Faster Faster Harder",
+"English language"
+],
+[
+"Thelma and Louise",
+"English language"
+],
+[
+"To Die For",
+"English language"
+],
+[
+"To Each His Own (film)",
+"English"
+],
+[
+"Topkapi (film)",
+"English"
+],
+[
+"Total Recall (film)",
+"English language"
+],
+[
+"Troy (film)",
+"English language"
+],
+[
+"Twelve O'Clock High",
+"English"
+],
+[
+"Victim (film)",
+"English"
+],
+[
+"Waking Life",
+"English language"
+],
+[
+"Wall Street (film)",
+"English"
+],
+[
+"Watch on the Rhine",
+"English language"
+],
+[
+"Where Are My Children?",
+"English language"
+],
+[
+"While You Were Sleeping",
+"English language"
+],
+[
+"Willow (film)",
+"English"
+],
+[
+"Witness for the Prosecution",
+"English language"
+],
+[
+"Woman of the Year",
+"English language"
+],
+[
+"Zardoz",
+"English"
+],
+[
+"Zug",
+"German language"
+],
+[
+"Z\u00e9ro de Conduite",
+"French language"
+]
+],
+"test": [
+[
+"10 Rillington Place",
+"English"
+],
+[
+"A Brief History of Time",
+"English"
+],
+[
+"A Few Good Men",
+"English"
+],
+[
+"A Man and a Woman",
+"French"
+],
+[
+"Abbott and Costello Meet Frankenstein",
+"English"
+],
+[
+"Airplane!",
+"English language"
+],
+[
+"Airport (film)",
+"English"
+],
+[
+"All That Heaven Allows",
+"English"
+],
+[
+"America, America",
+"English language"
+],
+[
+"American Naturalist",
+"English"
+],
+[
+"Anastasia (1956 film)",
+"English"
+],
+[
+"Animal Crackers (film)",
+"English"
+],
+[
+"Annals of Improbable Research",
+"English"
+],
+[
+"Apollo 13 (film)",
+"English language"
+],
+[
+"Back to the Future Part II",
+"English language"
+],
+[
+"Beetlejuice",
+"English language"
+],
+[
+"Big",
+"English language"
+],
+[
+"Bill & Ted's Excellent Adventure",
+"English"
+],
+[
+"Blow (film)",
+"English"
+],
+[
+"Broadway Melody of 1936",
+"English language"
+],
+[
+"Cape Fear (1962 film)",
+"English"
+],
+[
+"Carmen Jones",
+"English"
+],
+[
+"Cast Away",
+"English"
+],
+[
+"Conspiracy Theory (film)",
+"English language"
+],
+[
+"Darby O'Gill and the Little People",
+"English"
+],
+[
+"Darling (film)",
+"English"
+],
+[
+"Dead End",
+"English"
+],
+[
+"Death in Venice",
+"English"
+],
+[
+"Debbie Does Dallas",
+"English"
+],
+[
+"Deliverance",
+"English"
+],
+[
+"Detective Story",
+"English"
+],
+[
+"Dont Look Back",
+"English language"
+],
+[
+"Duel (film)",
+"English"
+],
+[
+"Duel in the Sun",
+"English"
+],
+[
+"Dumbo",
+"English language"
+],
+[
+"Educating Rita",
+"English"
+],
+[
+"Elmer Gantry",
+"English"
+],
+[
+"Entrapment (film)",
+"English language"
+],
+[
+"Escape from New York",
+"English language"
+],
+[
+"Executive Decision",
+"English language"
+],
+[
+"Farewell My Concubine",
+"Mandarin"
+],
+[
+"Fearless (film)",
+"English language"
+],
+[
+"Fierce Creatures",
+"English language"
+],
+[
+"Final Destination",
+"English"
+],
+[
+"Forbidden Planet",
+"English"
+],
+[
+"Forty-Ninth Parallel",
+"English"
+],
+[
+"Freaks",
+"English"
+],
+[
+"From Justin to Kelly",
+"English"
+],
+[
+"Funeral in Berlin",
+"English"
+],
+[
+"Ghost (film)",
+"English"
+],
+[
+"Gigli",
+"English"
+],
+[
+"Harvey (film)",
+"English"
+],
+[
+"Heaven's Gate (film)",
+"English"
+],
+[
+"Heavenly Creatures",
+"English language"
+],
+[
+"Hellraiser",
+"English"
+],
+[
+"Home Alone 2: Lost in New York",
+"English language"
+],
+[
+"House Party",
+"English"
+],
+[
+"House of 1000 Corpses",
+"English"
+],
+[
+"Jerry Maguire",
+"English"
+],
+[
+"John Q",
+"English language"
+],
+[
+"Jungle Fever",
+"English language"
+],
+[
+"Knute Rockne, All American",
+"English"
+],
+[
+"La Bamba (film)",
+"English"
+],
+[
+"Lost Horizon (film)",
+"English language"
+],
+[
+"L\u00e9on",
+"English language"
+],
+[
+"Mean Streets",
+"English language"
+],
+[
+"Michael Collins (film)",
+"English language"
+],
+[
+"Mrs. Miniver",
+"English language"
+],
+[
+"My Left Foot (film)",
+"English language"
+],
+[
+"My Man Godfrey",
+"English language"
+],
+[
+"Native Son",
+"English"
+],
+[
+"Nobody's Fool",
+"English language"
+],
+[
+"Nothing But a Man",
+"English language"
+],
+[
+"Of Mice and Men (1939 film)",
+"English"
+],
+[
+"Oh! What a Lovely War",
+"English"
+],
+[
+"Oklahoma!",
+"English"
+],
+[
+"On Golden Pond",
+"English language"
+],
+[
+"Paint Your Wagon",
+"English"
+],
+[
+"Porky's",
+"English language"
+],
+[
+"Princess Mononoke",
+"Japanese language"
+],
+[
+"Prizzi's Honor",
+"English"
+],
+[
+"Proceedings of the National Academy of Sciences",
+"English"
+],
+[
+"Quest for Fire",
+"English language"
+],
+[
+"Quills (film)",
+"English"
+],
+[
+"Quiz Show",
+"English language"
+],
+[
+"Quo Vadis (1951 film)",
+"English"
+],
+[
+"Ragtime (film)",
+"English language"
+],
+[
+"Red Beard",
+"Japanese"
+],
+[
+"Repo Man",
+"English language"
+],
+[
+"Reversal of Fortune",
+"English"
+],
+[
+"Roger & Me",
+"English language"
+],
+[
+"Russian Orthodox Church",
+"Church Slavonic"
+],
+[
+"Salesman (film)",
+"English"
+],
+[
+"Seven Brides for Seven Brothers",
+"English language"
+],
+[
+"Shadow of the Vampire",
+"English"
+],
+[
+"Shaft (1971 film)",
+"English language"
+],
+[
+"Sister Kenny",
+"English"
+],
+[
+"Sling Blade",
+"English language"
+],
+[
+"Song of the South",
+"English"
+],
+[
+"Stalag 17",
+"English"
+],
+[
+"Star Wars Episode II: Attack of the Clones",
+"English"
+],
+[
+"Star Wars Episode III: Revenge of the Sith",
+"English"
+],
+[
+"Star Wars Episode IV: A New Hope",
+"English"
+],
+[
+"Star Wars Episode V: The Empire Strikes Back",
+"English"
+],
+[
+"Star Wars Episode VI: Return of the Jedi",
+"English"
+],
+[
+"Sullivan's Travels",
+"English language"
+],
+[
+"Super Mario Bros. (film)",
+"English"
+],
+[
+"Superfly (film)",
+"English language"
+],
+[
+"Survivor (novel)",
+"English"
+],
+[
+"Sweet and Lowdown",
+"English"
+],
+[
+"Tampopo",
+"Japanese language"
+],
+[
+"Terms of Endearment",
+"English language"
+],
+[
+"The Accidental Tourist",
+"English"
+],
+[
+"The Apostle",
+"English"
+],
+[
+"The Bad and the Beautiful",
+"English"
+],
+[
+"The Band Wagon",
+"English"
+],
+[
+"The Bank Dick",
+"English language"
+],
+[
+"The Big Country",
+"English"
+],
+[
+"The Broadway Melody",
+"English language"
+],
+[
+"The Color of Money",
+"English language"
+],
+[
+"The Core",
+"English language"
+],
+[
+"The Count of Monte Cristo",
+"French language"
+],
+[
+"The Crying Game",
+"English language"
+],
+[
+"The Day After",
+"English language"
+],
+[
+"The Day the Earth Stood Still",
+"English language"
+],
+[
+"The Defiant Ones",
+"English"
+],
+[
+"The Fast and the Furious (2001 film)",
+"English language"
+],
+[
+"The Flintstones (film)",
+"English language"
+],
+[
+"The Gay Divorcee",
+"English"
+],
+[
+"The Great Mouse Detective",
+"English"
+],
+[
+"The Great Ziegfeld",
+"English language"
+],
+[
+"The Ice Storm",
+"English language"
+],
+[
+"The Insider (film)",
+"English"
+],
+[
+"The Ipcress File",
+"English"
+],
+[
+"The Last Temptation of Christ",
+"English language"
+],
+[
+"The Letter (1929 film)",
+"English"
+],
+[
+"The Letter (1940 film)",
+"English"
+],
+[
+"The Long Voyage Home",
+"English language"
+],
+[
+"The Lover",
+"English"
+],
+[
+"The Madness of King George",
+"English language"
+],
+[
+"The Maltese Falcon",
+"English language"
+],
+[
+"The Man in the High Castle",
+"English"
+],
+[
+"The Mask of Dimitrios",
+"English"
+],
+[
+"The Matrix",
+"English"
+],
+[
+"The Mummy (1959 film)",
+"English"
+],
+[
+"The Producers (1968 film)",
+"English"
+],
+[
+"The Public Enemy",
+"English"
+],
+[
+"The Sand Pebbles",
+"English"
+],
+[
+"The Sweet Hereafter",
+"English language"
+],
+[
+"The Tall T",
+"English"
+],
+[
+"The Thin Red Line (1998 film)",
+"English language"
+],
+[
+"The Tuxedo",
+"English"
+],
+[
+"The Urethra Chronicles",
+"English language"
+],
+[
+"The Yearling",
+"English"
+],
+[
+"Their Eyes Were Watching God",
+"English"
+],
+[
+"There's Something About Mary",
+"English"
+],
+[
+"To Be or Not to Be (1942 film)",
+"English language"
+],
+[
+"To Sir, with Love",
+"English"
+],
+[
+"Tromeo and Juliet",
+"English language"
+],
+[
+"True Grit",
+"English"
+],
+[
+"Vanilla Sky",
+"English"
+],
+[
+"Verbena Tragica",
+"Spanish language"
+],
+[
+"Wayne's World 2",
+"English"
+],
+[
+"Wings (film)",
+"English"
+],
+[
+"Women in Love (film)",
+"English language"
+],
+[
+"You Can't Take It with You",
+"English"
+]
+]
+},
+"genre": {
+"tune": [
+[
+"2300 AD",
+"Hard science fiction"
+],
+[
+"AOL Instant Messenger",
+"Instant messaging"
+],
+[
+"Adobe InDesign",
+"Desktop publishing"
+],
+[
+"Adventure Island II",
+"Platform game"
+],
+[
+"Amber Diceless Roleplaying Game",
+"Fantasy"
+],
+[
+"Anarchy Online",
+"MMORPG"
+],
+[
+"Asheron's Call",
+"MMORPG"
+],
+[
+"Asheron's Call 2",
+"MMORPG"
+],
+[
+"Backyard Baseball",
+"Sport"
+],
+[
+"Baldur's Gate series",
+"Computer role-playing game"
+],
+[
+"Bangai-O",
+"Shoot 'em up"
+],
+[
+"Bard's Tale (1985)",
+"Computer role-playing game"
+],
+[
+"Bash",
+"Unix shell"
+],
+[
+"Battlefield 1942",
+"First-person shooter"
+],
+[
+"Blackthorne",
+"Platform game"
+],
+[
+"Bubble Bobble",
+"Platform game"
+],
+[
+"Bubblegum Crash",
+"Mecha"
+],
+[
+"Call of Cthulhu (role-playing game)",
+"Horror"
+],
+[
+"Carmageddon",
+"Racing game"
+],
+[
+"Castle of the Winds",
+"RPG"
+],
+[
+"Catacomb 3D",
+"First-person shooter"
+],
+[
+"Chivalry and Sorcery",
+"Fantasy"
+],
+[
+"Chrono Trigger",
+"Computer role-playing game"
+],
+[
+"Civilization III",
+"Turn-based strategy"
+],
+[
+"Corridor 7",
+"First-person shooter"
+],
+[
+"Crazy Little Thing Called Love",
+"Rock"
+],
+[
+"Crest of the Stars",
+"Space opera"
+],
+[
+"Cyberpunk 2020",
+"Cyberpunk"
+],
+[
+"Dance Dance Revolution",
+"Music"
+],
+[
+"Day of the Tentacle",
+"Adventure game"
+],
+[
+"Destiny of an Emperor",
+"Computer role-playing game"
+],
+[
+"Doki Doki Panic",
+"Platform game"
+],
+[
+"Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+"Platform game"
+],
+[
+"Doom",
+"First-person shooter"
+],
+[
+"Doraemon",
+"Comedy"
+],
+[
+"Doshin the Giant",
+"Adventure game"
+],
+[
+"Dragon Half",
+"Comedy"
+],
+[
+"Dragons and Demons",
+"Fantasy"
+],
+[
+"Duke Nukem 3D",
+"First-person shooter"
+],
+[
+"Duke Nukem Forever",
+"First-person shooter"
+],
+[
+"EarthBound",
+"Computer role-playing game"
+],
+[
+"F-Zero: Maximum Velocity",
+"Racing game"
+],
+[
+"Final Fantasy Adventure",
+"Computer role-playing game"
+],
+[
+"Final Fantasy Anthology",
+"Computer role-playing game"
+],
+[
+"Final Fantasy II",
+"Computer role-playing game"
+],
+[
+"Final Fantasy Mystic Quest",
+"Computer role-playing game"
+],
+[
+"Final Fantasy Origins",
+"Computer role-playing game"
+],
+[
+"Final Fantasy VI",
+"Computer role-playing game"
+],
+[
+"Final Fantasy VII",
+"Computer role-playing game"
+],
+[
+"Final Fantasy VIII",
+"Computer role-playing game"
+],
+[
+"Final Fantasy X",
+"Computer role-playing game"
+],
+[
+"GNOME",
+"Desktop environment"
+],
+[
+"GNUstep",
+"Desktop environment"
+],
+[
+"GTK+",
+"Widget toolkit"
+],
+[
+"GURPS",
+"Universal"
+],
+[
+"Gamma World",
+"Science fiction"
+],
+[
+"Ghouls 'n Ghosts",
+"Platform game"
+],
+[
+"Glastonbury Festival",
+"Rock music"
+],
+[
+"Gnumeric",
+"Spreadsheet"
+],
+[
+"Gradius",
+"Scrolling shooter"
+],
+[
+"Halo: Combat Evolved",
+"First-person shooter"
+],
+[
+"HeXen II",
+"First-person shooter"
+],
+[
+"Heretic (video game)",
+"First-person shooter"
+],
+[
+"Heretic II",
+"Third-person shooter"
+],
+[
+"ICab",
+"Web browser"
+],
+[
+"ITunes",
+"Media player"
+],
+[
+"Imagine (song)",
+"Rock music"
+],
+[
+"Indiana Jones and the Fate of Atlantis",
+"Adventure game"
+],
+[
+"Indiana Jones and the Last Crusade: The Graphic Adventure",
+"Adventure game"
+],
+[
+"InterBase",
+"Database management system"
+],
+[
+"Internet Explorer",
+"Web browser"
+],
+[
+"K-Meleon",
+"Web browser"
+],
+[
+"King of Fighters (series)",
+"Fighting game"
+],
+[
+"Liero",
+"Platform game"
+],
+[
+"Links (web browser)",
+"Web browser"
+],
+[
+"Lord of the Rings RPG",
+"Fantasy"
+],
+[
+"Magical\u2606Shopping Arcade Abenobashi",
+"Parody"
+],
+[
+"Maniac Mansion",
+"Adventure game"
+],
+[
+"Marathon \u221e",
+"First-person shooter"
+],
+[
+"Mario Kart Super Circuit",
+"Racing game"
+],
+[
+"Mario Party",
+"Party game"
+],
+[
+"Mario Party 2",
+"Party game"
+],
+[
+"Mario Party 3",
+"Party game"
+],
+[
+"Mathematica",
+"Computer algebra system"
+],
+[
+"MediaWiki",
+"Wiki software"
+],
+[
+"Microsoft Flight Simulator",
+"Simulation"
+],
+[
+"Microsoft Office",
+"Office suite"
+],
+[
+"Mosaic (web browser)",
+"Web browser"
+],
+[
+"MySQL",
+"Relational database management system"
+],
+[
+"Nautilus file manager",
+"File manager"
+],
+[
+"Netscape Navigator",
+"Web browser"
+],
+[
+"Neverwinter Nights",
+"Computer role-playing game"
+],
+[
+"Novell Evolution",
+"Personal information manager"
+],
+[
+"OmniWeb",
+"Web browser"
+],
+[
+"Perfect General",
+"Strategy game"
+],
+[
+"PlaneShift",
+"MMORPG"
+],
+[
+"Pok\u00e9mon Ruby and Sapphire",
+"Computer role-playing game"
+],
+[
+"Prince of Persia",
+"Platform game"
+],
+[
+"Privoxy",
+"Proxy server"
+],
+[
+"Quake",
+"First-person shooter"
+],
+[
+"Quake III Arena",
+"First-person shooter"
+],
+[
+"Radical Dreamers",
+"Adventure game"
+],
+[
+"Return to Castle Wolfenstein",
+"First-person shooter"
+],
+[
+"Rise of the Robots",
+"Fighting game"
+],
+[
+"Rock Around the Clock",
+"Rock and roll"
+],
+[
+"SPARK programming language",
+"Programming language"
+],
+[
+"Safari (web browser)",
+"Web browser"
+],
+[
+"Sam & Max Hit the Road",
+"Adventure game"
+],
+[
+"Secret of Mana",
+"Computer role-playing game"
+],
+[
+"SiN",
+"First-person shooter"
+],
+[
+"SimpleText",
+"Text editor"
+],
+[
+"Sonic the Hedgehog (8-bit)",
+"Platform game"
+],
+[
+"Sonic the Hedgehog CD",
+"Platform game"
+],
+[
+"Soul Calibur",
+"Fighting game"
+],
+[
+"Spear of Destiny (computer game)",
+"First-person shooter"
+],
+[
+"Stellvia of the Universe",
+"Science fiction"
+],
+[
+"Super Mario 64",
+"Platform game"
+],
+[
+"Super Mario Bros.",
+"Platform game"
+],
+[
+"Super Mario Bros.: The Lost Levels",
+"Platform game"
+],
+[
+"Super Mario Land 2: 6 Golden Coins",
+"Platform game"
+],
+[
+"Super Mario Sunshine",
+"Platform game"
+],
+[
+"Suspended",
+"Interactive fiction"
+],
+[
+"Tecmo Super Bowl",
+"Football"
+],
+[
+"Tetris",
+"Computer puzzle game"
+],
+[
+"The Illuminatus! Trilogy",
+"Science fiction"
+],
+[
+"The Neverhood",
+"Adventure game"
+],
+[
+"The Simpsons Road Rage",
+"Racing game"
+],
+[
+"The Super Dimension Fortress Macross",
+"Mecha"
+],
+[
+"Twilight 2000",
+"Alternate history (fiction)"
+],
+[
+"Unreal",
+"First-person shooter"
+],
+[
+"Vagrant Story",
+"Computer role-playing game"
+],
+[
+"Voltron",
+"Mecha"
+],
+[
+"Warcraft",
+"Real-time strategy"
+],
+[
+"Wario Land: Super Mario Land 3",
+"Platform game"
+],
+[
+"WinZip",
+"File archiver"
+],
+[
+"Wolfenstein 3D",
+"First-person shooter"
+],
+[
+"WorldWideWeb",
+"Web browser"
+],
+[
+"X Window System",
+"Windowing system"
+],
+[
+"XFree86",
+"Windowing system"
+],
+[
+"Xfce",
+"Desktop environment"
+],
+[
+"Zero Wing",
+"Scrolling shooter"
+],
+[
+"Zool",
+"Platform game"
+]
+],
+"test": [
+[
+"1,000 Hours",
+"Punk rock"
+],
+[
+"10-Yard Fight",
+"American football"
+],
+[
+"Aberrant (role-playing game)",
+"Superhero"
+],
+[
+"AbiWord",
+"Word processor"
+],
+[
+"Ace Combat 04",
+"Simulation"
+],
+[
+"Amazing 3",
+"Science fiction"
+],
+[
+"America's Army",
+"First-person shooter"
+],
+[
+"Anarchy in the U.K.",
+"Punk rock"
+],
+[
+"Another One Bites the Dust",
+"Rock"
+],
+[
+"Area 51 (video game)",
+"Light gun"
+],
+[
+"Banjo-Kazooie",
+"Platform game"
+],
+[
+"Banjo-Tooie",
+"Platform game"
+],
+[
+"Battle Angel Alita",
+"Cyberpunk"
+],
+[
+"Beneath a Steel Sky",
+"Adventure game"
+],
+[
+"Bloodwych",
+"Role-playing game"
+],
+[
+"Bombuzal",
+"Computer puzzle game"
+],
+[
+"Boogiepop Phantom",
+"Mystery"
+],
+[
+"Camino",
+"Web browser"
+],
+[
+"Chocobo Racing",
+"Racing game"
+],
+[
+"Chocobo's Mysterious Dungeon",
+"Computer role-playing game"
+],
+[
+"Chrono Cross",
+"Computer role-playing game"
+],
+[
+"Counter-Strike",
+"First-person shooter"
+],
+[
+"Daikatana",
+"First-person shooter"
+],
+[
+"Descent (computer game)",
+"First-person shooter"
+],
+[
+"Diablo II: Lord of Destruction",
+"Computer role-playing game"
+],
+[
+"Dillo",
+"Web browser"
+],
+[
+"DirectX",
+"Application framework"
+],
+[
+"Donkey Kong Land",
+"Platform game"
+],
+[
+"Doom 3",
+"First-person shooter"
+],
+[
+"DragonQuest",
+"Fantasy"
+],
+[
+"Duck Hunt",
+"Arcade game"
+],
+[
+"Dune (computer game)",
+"Strategy game"
+],
+[
+"Earth & Beyond",
+"MMORPG"
+],
+[
+"Earthdawn",
+"Fantasy"
+],
+[
+"Earthworm Jim",
+"Platform game"
+],
+[
+"Empire Earth",
+"Real-time strategy"
+],
+[
+"Epiphany (web browser)",
+"Web browser"
+],
+[
+"EverQuest",
+"MMORPG"
+],
+[
+"Everway",
+"Fantasy"
+],
+[
+"Exalted",
+"High fantasy"
+],
+[
+"Eye of the Beholder (computer game)",
+"Computer role-playing game"
+],
+[
+"F-Zero",
+"Racing game"
+],
+[
+"FUDGE",
+"Universal"
+],
+[
+"Fancy Lala",
+"Magical girl"
+],
+[
+"Fighting Fantasy Game Books",
+"Fantasy"
+],
+[
+"Final Fantasy (video game)",
+"Computer role-playing game"
+],
+[
+"Final Fantasy Chronicles",
+"Computer role-playing game"
+],
+[
+"Final Fantasy III",
+"Computer role-playing game"
+],
+[
+"Final Fantasy IV",
+"Computer role-playing game"
+],
+[
+"Final Fantasy Legend",
+"Computer role-playing game"
+],
+[
+"Final Fantasy V",
+"Computer role-playing game"
+],
+[
+"Final Fight",
+"Fighting game"
+],
+[
+"Full Throttle",
+"Adventure game"
+],
+[
+"GIMP",
+"Bitmap graphics editor"
+],
+[
+"GNAT",
+"Compiler"
+],
+[
+"GNU Emacs",
+"Text editor"
+],
+[
+"Galaxy Express 999",
+"Science fiction"
+],
+[
+"Galeon",
+"Web browser"
+],
+[
+"GoldenEye 007",
+"First-person shooter"
+],
+[
+"Good Vs. Bad 2",
+"Real-time strategy"
+],
+[
+"Great Giana Sisters",
+"Platform game"
+],
+[
+"Grim Fandango",
+"Adventure game"
+],
+[
+"Half-Life",
+"First-person shooter"
+],
+[
+"HeXen",
+"First-person shooter"
+],
+[
+"Heavy Metal: F.A.K.K.\u00b2",
+"Third-person shooter"
+],
+[
+"IRCle",
+"Internet Relay Chat"
+],
+[
+"KDE",
+"Desktop environment"
+],
+[
+"Kid Icarus",
+"Platform game"
+],
+[
+"Kult",
+"Horror"
+],
+[
+"Kuru Kuru Kururin",
+"Puzzle"
+],
+[
+"LOOM",
+"Adventure game"
+],
+[
+"Lemmings (video game)",
+"Computer puzzle game"
+],
+[
+"MPlayer",
+"Media player"
+],
+[
+"Marathon (computer game series)",
+"First-person shooter"
+],
+[
+"Mario Is Missing!",
+"Educational game"
+],
+[
+"Mario Kart 64",
+"Racing game"
+],
+[
+"Mario Party 4",
+"Party game"
+],
+[
+"Master of Orion",
+"Turn-based strategy"
+],
+[
+"Medal of Honor: Allied Assault",
+"First-person shooter"
+],
+[
+"Megamix (Britney Spears single)",
+"Pop music"
+],
+[
+"Metal Gear Solid",
+"Stealth-based game"
+],
+[
+"Middle-earth Role Playing",
+"Fantasy"
+],
+[
+"Missile Command",
+"Shoot 'em up"
+],
+[
+"Monkey Island 2: LeChuck's Revenge",
+"Adventure game"
+],
+[
+"Mozilla Firefox",
+"Web browser"
+],
+[
+"Myst",
+"Adventure game"
+],
+[
+"OpenOffice.org",
+"Office suite"
+],
+[
+"Operation Flashpoint",
+"First-person shooter"
+],
+[
+"Oracle database",
+"Relational database management system"
+],
+[
+"PHP",
+"Scripting language"
+],
+[
+"Paper Mario",
+"Role-playing game"
+],
+[
+"Paranoia (role-playing game)",
+"Humour"
+],
+[
+"Perfect Dark",
+"First-person shooter"
+],
+[
+"PhpBB",
+"Internet forum"
+],
+[
+"Pinkpop",
+"Rock music"
+],
+[
+"Planescape: Torment",
+"Computer role-playing game"
+],
+[
+"Power Stone",
+"Fighting game"
+],
+[
+"Quake II",
+"First-person shooter"
+],
+[
+"QuarkXPress",
+"Desktop publishing"
+],
+[
+"R-Type",
+"Scrolling shooter"
+],
+[
+"REALbasic",
+"Computer programming"
+],
+[
+"Radar Love",
+"Hard rock"
+],
+[
+"Radiant Silvergun",
+"Scrolling shooter"
+],
+[
+"Railroad Tycoon",
+"Strategy game"
+],
+[
+"Ravenloft",
+"Gothic novel"
+],
+[
+"Red Faction",
+"First-person shooter"
+],
+[
+"Return to Zork",
+"Adventure game"
+],
+[
+"Rick Dangerous",
+"Platform game"
+],
+[
+"Ringworld (role-playing game)",
+"Science fiction"
+],
+[
+"Rise of the Triad",
+"First-person shooter"
+],
+[
+"Rolemaster",
+"Fantasy"
+],
+[
+"RuneQuest",
+"Fantasy"
+],
+[
+"RuneScape",
+"MMORPG"
+],
+[
+"Sendmail",
+"Mail transfer agent"
+],
+[
+"SimEarth",
+"Simulation"
+],
+[
+"Smells Like Teen Spirit",
+"Grunge music"
+],
+[
+"Soldier of Fortune (computer game)",
+"First-person shooter"
+],
+[
+"Sonic the Hedgehog (16-bit)",
+"Platform game"
+],
+[
+"Sonic the Hedgehog 2",
+"Platform game"
+],
+[
+"Sonic the Hedgehog 3",
+"Platform game"
+],
+[
+"Soul Edge",
+"Fighting game"
+],
+[
+"Star Frontiers",
+"Science fiction"
+],
+[
+"Star Wars Jedi Knight II: Jedi Outcast",
+"First-person shooter"
+],
+[
+"Star Wars Jedi Knight: Dark Forces II",
+"First-person shooter"
+],
+[
+"StarCraft",
+"Real-time strategy"
+],
+[
+"Super Mario Bros. 2",
+"Platform game"
+],
+[
+"Super Mario Bros. 3",
+"Platform game"
+],
+[
+"Super Mario Kart",
+"Racing game"
+],
+[
+"Super Mario Land",
+"Platform game"
+],
+[
+"Super Mario World",
+"Platform game"
+],
+[
+"Super Mario World 2: Yoshi's Island",
+"Platform game"
+],
+[
+"Super Mario remake series",
+"Platform game"
+],
+[
+"Super Smash Bros. Melee",
+"Fighting game"
+],
+[
+"Survivor (novel)",
+"Satire"
+],
+[
+"Tekken",
+"Fighting game"
+],
+[
+"The Curse of Monkey Island",
+"Adventure game"
+],
+[
+"The Dark Eye",
+"Fantasy"
+],
+[
+"The Dig",
+"Adventure game"
+],
+[
+"The Hitchhiker's Guide to the Galaxy (computer game)",
+"Interactive fiction"
+],
+[
+"The Secret of Monkey Island",
+"Adventure game"
+],
+[
+"The Whispering Vault",
+"Horror"
+],
+[
+"Time Crisis",
+"Light gun"
+],
+[
+"Tom Clancy's Ghost Recon",
+"Tactical shooter"
+],
+[
+"Tom Clancy's Rainbow Six",
+"Tactical shooter"
+],
+[
+"Tom Clancy's Splinter Cell",
+"Stealth-based game"
+],
+[
+"Treasure Island Dizzy",
+"Adventure game"
+],
+[
+"Tunnels and Trolls",
+"Fantasy"
+],
+[
+"Ultima Online",
+"MMORPG"
+],
+[
+"Unix Amiga Emulator",
+"Emulator"
+],
+[
+"Virtua Fighter",
+"Fighting game"
+],
+[
+"Warcraft II",
+"Strategy game"
+],
+[
+"Warcraft III",
+"Real-time strategy"
+],
+[
+"We Will Rock You",
+"Rock"
+],
+[
+"Winamp",
+"Media player"
+],
+[
+"XEmacs",
+"Text editor"
+],
+[
+"Xenogears",
+"Computer role-playing game"
+],
+[
+"Xenophobe (video game)",
+"Platform game"
+],
+[
+"Yoshi's Story",
+"Platform game"
+],
+[
+"Zelda II: The Adventure of Link",
+"Adventure game"
+]
+]
+},
+"developer": {
+"tune": [
+[
+"A/UX",
+"Apple Computer"
+],
+[
+"AIX operating system",
+"IBM"
+],
+[
+"Adobe InDesign",
+"Adobe Systems"
+],
+[
+"Adventure Island II",
+"Hudson Soft"
+],
+[
+"Anarchy Online",
+"Funcom"
+],
+[
+"Arkanoid",
+"Taito Corporation"
+],
+[
+"Asteroids",
+"Atari Games"
+],
+[
+"Bahamut Lagoon",
+"Square Co., Ltd."
+],
+[
+"Baldur's Gate series",
+"BioWare"
+],
+[
+"Bangai-O",
+"Treasure Co. Ltd"
+],
+[
+"Bard's Tale (1985)",
+"Interplay Entertainment"
+],
+[
+"Bash",
+"GNU"
+],
+[
+"Blackthorne",
+"Blizzard Entertainment"
+],
+[
+"Bubble Bobble",
+"Taito Corporation"
+],
+[
+"Centipede (video game)",
+"Atari Games"
+],
+[
+"Chrono Trigger",
+"Square Co., Ltd."
+],
+[
+"Colonization (game)",
+"MicroProse"
+],
+[
+"Commodore 64",
+"Commodore International"
+],
+[
+"Dance Dance Revolution",
+"Konami"
+],
+[
+"Day of the Tentacle",
+"LucasArts"
+],
+[
+"Donkey Kong 64",
+"Rare (video game company)"
+],
+[
+"Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+"Rare (video game company)"
+],
+[
+"Dr. Mario (video game)",
+"Nintendo"
+],
+[
+"Duke Nukem 3D",
+"3D Realms"
+],
+[
+"Duke Nukem Forever",
+"3D Realms"
+],
+[
+"EMac",
+"Apple Computer"
+],
+[
+"F-Zero: Maximum Velocity",
+"Nintendo"
+],
+[
+"Final Fantasy Adventure",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy Anthology",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy II",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy IX",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy Mystic Quest",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy Origins",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy Tactics",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy VI",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy VII",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy VIII",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy X",
+"Square Co., Ltd."
+],
+[
+"Final Lap",
+"Namco"
+],
+[
+"Ghouls 'n Ghosts",
+"Capcom"
+],
+[
+"Gradius",
+"Konami"
+],
+[
+"HeXen II",
+"Raven Software"
+],
+[
+"Hotmail",
+"Microsoft"
+],
+[
+"IMac",
+"Apple Computer"
+],
+[
+"ITunes",
+"Apple Computer"
+],
+[
+"Indiana Jones and the Fate of Atlantis",
+"LucasArts"
+],
+[
+"Indiana Jones and the Last Crusade: The Graphic Adventure",
+"LucasArts"
+],
+[
+"InterBase",
+"Borland"
+],
+[
+"Lynx (web browser)",
+"University of Kansas"
+],
+[
+"MSN Messenger",
+"Microsoft"
+],
+[
+"Mac OS X",
+"Apple Computer"
+],
+[
+"Mac OS X Server",
+"Apple Computer"
+],
+[
+"Mac OS X v10.3",
+"Apple Computer"
+],
+[
+"Maniac Mansion",
+"LucasArts"
+],
+[
+"Marathon \u221e",
+"Bungie Studios"
+],
+[
+"Marble Madness",
+"Atari Games"
+],
+[
+"Mario Bros.",
+"Nintendo"
+],
+[
+"Mario Kart Super Circuit",
+"Nintendo"
+],
+[
+"Mario Party",
+"Hudson Soft"
+],
+[
+"Mario Party 2",
+"Hudson Soft"
+],
+[
+"Mario Party 3",
+"Hudson Soft"
+],
+[
+"Microsoft Office",
+"Microsoft"
+],
+[
+"Microsoft Virtual PC",
+"Microsoft"
+],
+[
+"Microsoft Windows",
+"Microsoft"
+],
+[
+"Mosaic (web browser)",
+"National Center for Supercomputing Applications"
+],
+[
+"Nautilus file manager",
+"GNOME"
+],
+[
+"Netscape Navigator",
+"Netscape Communications Corporation"
+],
+[
+"Neverwinter Nights",
+"BioWare"
+],
+[
+"New Zealand Story",
+"Taito Corporation"
+],
+[
+"NiGHTS Into Dreams...",
+"Sonic Team"
+],
+[
+"Pac-Man",
+"Namco"
+],
+[
+"Pole Position",
+"Namco"
+],
+[
+"Preview (software)",
+"Apple Computer"
+],
+[
+"Prince of Persia",
+"Br\u00f8derbund"
+],
+[
+"Radar Scope",
+"Nintendo"
+],
+[
+"Radical Dreamers",
+"Square Co., Ltd."
+],
+[
+"Safari (web browser)",
+"Apple Computer"
+],
+[
+"Sam & Max Hit the Road",
+"LucasArts"
+],
+[
+"Secret of Mana",
+"Square Co., Ltd."
+],
+[
+"SiN",
+"Ritual Entertainment"
+],
+[
+"Sid Meier's Alpha Centauri",
+"Firaxis Games"
+],
+[
+"SimCity",
+"Maxis"
+],
+[
+"SimCity 2000",
+"Maxis"
+],
+[
+"SimpleText",
+"Apple Computer"
+],
+[
+"Sonic Adventure DX: Director's Cut",
+"Sonic Team"
+],
+[
+"Sonic Mega Collection",
+"Sonic Team"
+],
+[
+"Sonic the Hedgehog (8-bit)",
+"Sega"
+],
+[
+"Sonic the Hedgehog CD",
+"Sonic Team"
+],
+[
+"Soul Calibur",
+"Namco"
+],
+[
+"Space Invaders",
+"Taito Corporation"
+],
+[
+"Star Trek: The Next Generation, A Final Unity",
+"MicroProse"
+],
+[
+"Star Trek: Voyager Elite Force",
+"Raven Software"
+],
+[
+"Super Mario Bros.",
+"Nintendo"
+],
+[
+"Super Mario Bros.: The Lost Levels",
+"Nintendo"
+],
+[
+"Super Mario Land 2: 6 Golden Coins",
+"Nintendo"
+],
+[
+"Super Mario Sunshine",
+"Nintendo"
+],
+[
+"Suspended",
+"Infocom"
+],
+[
+"The Legend of Zelda",
+"Nintendo"
+],
+[
+"The Legend of Zelda: A Link to the Past",
+"Nintendo"
+],
+[
+"The Legend of Zelda: Ocarina of Time Master Quest",
+"Nintendo"
+],
+[
+"The Legend of Zelda: The Wind Waker",
+"Nintendo"
+],
+[
+"The Lost Vikings",
+"Blizzard Entertainment"
+],
+[
+"The Sims Online",
+"Maxis"
+],
+[
+"Total Annihilation",
+"Cavedog Entertainment"
+],
+[
+"Vagrant Story",
+"Square Co., Ltd."
+],
+[
+"Warcraft",
+"Blizzard Entertainment"
+],
+[
+"Wario Land: Super Mario Land 3",
+"Nintendo"
+],
+[
+"Xserve",
+"Apple Computer"
+],
+[
+"Yahoo! Messenger",
+"Yahoo!"
+],
+[
+"Zero Wing",
+"Toaplan"
+]
+],
+"test": [
+[
+"10-Yard Fight",
+"Irem (company)"
+],
+[
+"3-D Worldrunner",
+"Square Co., Ltd."
+],
+[
+"720\u00b0",
+"Atari Games"
+],
+[
+"Ace Combat 04",
+"Namco"
+],
+[
+"Adventure (Atari 2600)",
+"Atari Games"
+],
+[
+"Apple IIGS",
+"Apple Computer"
+],
+[
+"BS Zelda",
+"Nintendo"
+],
+[
+"Banjo-Kazooie",
+"Rare (video game company)"
+],
+[
+"Banjo-Tooie",
+"Rare (video game company)"
+],
+[
+"Battletoads",
+"Rare (video game company)"
+],
+[
+"Battlezone",
+"Atari Games"
+],
+[
+"BeOS",
+"Be Incorporated"
+],
+[
+"Beneath a Steel Sky",
+"Revolution Software"
+],
+[
+"Chocobo Racing",
+"Square Co., Ltd."
+],
+[
+"Chocobo's Mysterious Dungeon",
+"Square Co., Ltd."
+],
+[
+"Chrono Cross",
+"Square Co., Ltd."
+],
+[
+"Civilization (computer game)",
+"MicroProse"
+],
+[
+"Civilization II",
+"MicroProse"
+],
+[
+"Classic (Mac OS X)",
+"Apple Computer"
+],
+[
+"Crystalis",
+"SNK Playmore"
+],
+[
+"Darwin (operating system)",
+"Apple Computer"
+],
+[
+"DirectX",
+"Microsoft"
+],
+[
+"Donkey Kong 3",
+"Nintendo"
+],
+[
+"Donkey Kong Land",
+"Rare (video game company)"
+],
+[
+"Epiphany (web browser)",
+"GNOME"
+],
+[
+"Eye of the Beholder (computer game)",
+"Westwood Studios"
+],
+[
+"F-Zero",
+"Nintendo"
+],
+[
+"Fallout (computer game)",
+"Interplay Entertainment"
+],
+[
+"Final Fantasy (video game)",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy Chronicles",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy III",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy IV",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy Legend",
+"Square Co., Ltd."
+],
+[
+"Final Fantasy V",
+"Square Co., Ltd."
+],
+[
+"Final Fight",
+"Capcom"
+],
+[
+"Full Throttle",
+"LucasArts"
+],
+[
+"GNU",
+"GNU Project"
+],
+[
+"GNU C Library",
+"GNU Project"
+],
+[
+"GNU Emacs",
+"GNU Project"
+],
+[
+"Galeon",
+"GNOME"
+],
+[
+"GoldenEye 007",
+"Rare (video game company)"
+],
+[
+"Grim Fandango",
+"LucasArts"
+],
+[
+"Half-Life",
+"Valve Corporation"
+],
+[
+"HeXen",
+"Raven Software"
+],
+[
+"Heavy Metal: F.A.K.K.\u00b2",
+"Ritual Entertainment"
+],
+[
+"ISync",
+"Apple Computer"
+],
+[
+"Killer Instinct",
+"Rare (video game company)"
+],
+[
+"Kingdom Hearts",
+"Square Co., Ltd."
+],
+[
+"LOOM",
+"LucasArts"
+],
+[
+"Luigi's Mansion",
+"Nintendo"
+],
+[
+"MS-DOS",
+"Microsoft"
+],
+[
+"Mac OS",
+"Apple Computer"
+],
+[
+"Marathon (computer game series)",
+"Bungie Studios"
+],
+[
+"Mario Kart 64",
+"Nintendo"
+],
+[
+"Mario Party 4",
+"Hudson Soft"
+],
+[
+"Metal Gear Solid",
+"Konami"
+],
+[
+"Millipede (game)",
+"Atari Games"
+],
+[
+"Missile Command",
+"Atari Games"
+],
+[
+"MultiPlan",
+"Microsoft"
+],
+[
+"Oracle database",
+"Oracle Corporation"
+],
+[
+"Perfect Dark",
+"Rare (video game company)"
+],
+[
+"Phantasy Star Online",
+"Sonic Team"
+],
+[
+"Power Mac G5",
+"Apple Computer"
+],
+[
+"Power Stone",
+"Capcom"
+],
+[
+"Puzzle Bobble",
+"Taito Corporation"
+],
+[
+"R-Type",
+"Irem (company)"
+],
+[
+"Radiant Silvergun",
+"Treasure Co. Ltd"
+],
+[
+"Railroad Tycoon",
+"MicroProse"
+],
+[
+"Rainbow Islands",
+"Taito Corporation"
+],
+[
+"Return to Zork",
+"Infocom"
+],
+[
+"Rise of the Triad",
+"Apogee Software"
+],
+[
+"SimCity 3000",
+"Maxis"
+],
+[
+"SimCity 4",
+"Maxis"
+],
+[
+"SimEarth",
+"Maxis"
+],
+[
+"Solaris Operating Environment",
+"Sun Microsystems"
+],
+[
+"Soldier of Fortune (computer game)",
+"Raven Software"
+],
+[
+"Sonic Adventure",
+"Sonic Team"
+],
+[
+"Sonic Heroes",
+"Sonic Team"
+],
+[
+"Sonic the Hedgehog (16-bit)",
+"Sonic Team"
+],
+[
+"Sonic the Hedgehog 3",
+"Sonic Team"
+],
+[
+"Soul Edge",
+"Namco"
+],
+[
+"Star Trek: Generations (game)",
+"MicroProse"
+],
+[
+"Star Wars Jedi Knight II: Jedi Outcast",
+"Raven Software"
+],
+[
+"Star Wars Jedi Knight: Dark Forces II",
+"LucasArts"
+],
+[
+"StarCraft",
+"Blizzard Entertainment"
+],
+[
+"Street Fighter II",
+"Capcom"
+],
+[
+"SunDog: Frozen Legacy",
+"FTL Games"
+],
+[
+"Super Mario Bros. 2",
+"Nintendo"
+],
+[
+"Super Mario Bros. 3",
+"Nintendo"
+],
+[
+"Super Mario Kart",
+"Nintendo"
+],
+[
+"Super Mario Land",
+"Nintendo"
+],
+[
+"Super Mario RPG: Legend of the Seven Stars",
+"Square Co., Ltd."
+],
+[
+"Super Mario World",
+"Nintendo"
+],
+[
+"Super Mario World 2: Yoshi's Island",
+"Nintendo"
+],
+[
+"Super Mario remake series",
+"Nintendo"
+],
+[
+"Tekken",
+"Namco"
+],
+[
+"The Dig",
+"LucasArts"
+],
+[
+"The Hitchhiker's Guide to the Galaxy (computer game)",
+"Infocom"
+],
+[
+"The Legend of Zelda: Majora's Mask",
+"Nintendo"
+],
+[
+"The Sims",
+"Maxis"
+],
+[
+"Warcraft II",
+"Blizzard Entertainment"
+],
+[
+"Warcraft III",
+"Blizzard Entertainment"
+],
+[
+"Winamp",
+"Nullsoft"
+],
+[
+"Windows NT",
+"Microsoft"
+],
+[
+"Xenogears",
+"Square Co., Ltd."
+],
+[
+"Yoshi's Story",
+"Nintendo"
+],
+[
+"Zaxxon",
+"Sega"
+],
+[
+"Zelda II: The Adventure of Link",
+"Nintendo"
+]
+]
+},
+"party": {
+"tune": [
+[
+"Adlai E. Stevenson",
+"Democratic Party (United States)"
+],
+[
+"Andrew Bonar Law",
+"Conservative Party (UK)"
+],
+[
+"Andrew Fisher",
+"Australian Labor Party"
+],
+[
+"Andrew Jackson",
+"Democratic Party (United States)"
+],
+[
+"Angela Merkel",
+"Christian Democratic Union (Germany)"
+],
+[
+"Anthony Eden",
+"Conservative Party (UK)"
+],
+[
+"Arnold Schwarzenegger",
+"Republican Party (United States)"
+],
+[
+"Arthur Balfour",
+"Conservative Party (UK)"
+],
+[
+"Arthur Fadden",
+"National Party of Australia"
+],
+[
+"Barney Frank",
+"Democratic Party (United States)"
+],
+[
+"Ben Chifley",
+"Australian Labor Party"
+],
+[
+"Benjamin Harrison",
+"Republican Party (United States)"
+],
+[
+"Bill Bradley",
+"Democratic Party (United States)"
+],
+[
+"Bill Frist",
+"Republican Party (United States)"
+],
+[
+"Bob Graham",
+"Democratic Party (United States)"
+],
+[
+"Bob Hawke",
+"Australian Labor Party"
+],
+[
+"Brian Mulroney",
+"Progressive Conservative Party of Canada"
+],
+[
+"Daniel Akaka",
+"Democratic Party (United States)"
+],
+[
+"Dean Barkley",
+"Independence Party of Minnesota"
+],
+[
+"Dwight D. Eisenhower",
+"Republican Party (United States)"
+],
+[
+"Earle Page",
+"National Party of Australia"
+],
+[
+"Edward Brooke",
+"Republican Party (United States)"
+],
+[
+"Edward Heath",
+"Conservative Party (UK)"
+],
+[
+"Edward Smith-Stanley, 14th Earl of Derby",
+"Conservative Party (UK)"
+],
+[
+"Ernest Hollings",
+"Democratic Party (United States)"
+],
+[
+"Ernesto Zedillo",
+"Institutional Revolutionary Party"
+],
+[
+"Frank Forde",
+"Australian Labor Party"
+],
+[
+"Franklin D. Roosevelt",
+"Democratic Party (United States)"
+],
+[
+"Franklin Pierce",
+"Democratic Party (United States)"
+],
+[
+"Fran\u00e7ois Mitterrand",
+"Socialist Party (France)"
+],
+[
+"Frederick North, Lord North",
+"Tory"
+],
+[
+"George Allen (politician)",
+"Republican Party (United States)"
+],
+[
+"George Canning",
+"Tory"
+],
+[
+"George Grenville",
+"Whig"
+],
+[
+"George H. W. Bush",
+"Republican Party (United States)"
+],
+[
+"Gough Whitlam",
+"Australian Labor Party"
+],
+[
+"Gray Davis",
+"Democratic Party (United States)"
+],
+[
+"Grover Cleveland",
+"Democratic Party (United States)"
+],
+[
+"Harold Holt",
+"Liberal Party of Australia"
+],
+[
+"Harold Macmillan",
+"Conservative Party (UK)"
+],
+[
+"Helen Clark",
+"New Zealand Labour Party"
+],
+[
+"Henry Addington, 1st Viscount Sidmouth",
+"Tory"
+],
+[
+"Henry Campbell-Bannerman",
+"Liberal Party (UK)"
+],
+[
+"Henry M. Jackson",
+"Democratic Party (United States)"
+],
+[
+"Henry Temple, 3rd Viscount Palmerston",
+"Liberal Party (UK)"
+],
+[
+"Herbert Henry Asquith",
+"Liberal Party (UK)"
+],
+[
+"Howard Dean",
+"Democratic Party (United States)"
+],
+[
+"James Callaghan",
+"Labour Party (UK)"
+],
+[
+"James Garfield",
+"Republican Party (United States)"
+],
+[
+"James K. Polk",
+"Democratic Party (United States)"
+],
+[
+"James Scullin",
+"Australian Labor Party"
+],
+[
+"James Traficant",
+"Democratic Party (United States)"
+],
+[
+"Jerry Brown",
+"Democratic Party (United States)"
+],
+[
+"Joe Lieberman",
+"Democratic Party (United States)"
+],
+[
+"John Adams",
+"Federalist Party (United States)"
+],
+[
+"John Curtin",
+"Australian Labor Party"
+],
+[
+"John Diefenbaker",
+"Progressive Conservative Party of Canada"
+],
+[
+"John Edwards",
+"Democratic Party (United States)"
+],
+[
+"John Major",
+"Conservative Party (UK)"
+],
+[
+"John Stuart, 3rd Earl of Bute",
+"Tory"
+],
+[
+"Kim Campbell",
+"Progressive Conservative Party of Canada"
+],
+[
+"Louis St. Laurent",
+"Liberal Party of Canada"
+],
+[
+"Luis Alva Castro",
+"American Popular Revolutionary Alliance"
+],
+[
+"Malcolm Fraser",
+"Liberal Party of Australia"
+],
+[
+"Mark Dayton",
+"Minnesota Democratic-Farmer-Labor Party"
+],
+[
+"Mark Pryor",
+"Democratic Party (United States)"
+],
+[
+"Mary Landrieu",
+"Democratic Party (United States)"
+],
+[
+"Max Baucus",
+"Democratic Party (United States)"
+],
+[
+"Miguel de la Madrid",
+"Institutional Revolutionary Party"
+],
+[
+"Mike Huckabee",
+"Republican Party (United States)"
+],
+[
+"Mwai Kibaki",
+"National Rainbow Coalition"
+],
+[
+"Neville Chamberlain",
+"Conservative Party (UK)"
+],
+[
+"Paul Keating",
+"Australian Labor Party"
+],
+[
+"Pete Domenici",
+"Republican Party (United States)"
+],
+[
+"Prescott Bush",
+"Republican Party (United States)"
+],
+[
+"Ramsay MacDonald",
+"Labour Party (UK)"
+],
+[
+"Rebecca Latimer Felton",
+"Democratic Party (United States)"
+],
+[
+"Rick Santorum",
+"Republican Party (United States)"
+],
+[
+"Robert Byrd",
+"Democratic Party (United States)"
+],
+[
+"Robert Jenkinson, 2nd Earl of Liverpool",
+"Tory"
+],
+[
+"Robert Peel",
+"Conservative Party (UK)"
+],
+[
+"Roman Herzog",
+"Christian Democratic Union (Germany)"
+],
+[
+"Rutherford B. Hayes",
+"Republican Party (United States)"
+],
+[
+"Spencer Perceval",
+"Tory"
+],
+[
+"Stanley Bruce",
+"Nationalist Party of Australia"
+],
+[
+"Stephen A. Douglas",
+"Democratic Party (United States)"
+],
+[
+"Ted Kennedy",
+"Democratic Party (United States)"
+],
+[
+"Ted Stevens",
+"Republican Party (United States)"
+],
+[
+"Thabo Mbeki",
+"African National Congress"
+],
+[
+"Thad Cochran",
+"Republican Party (United States)"
+],
+[
+"Theodor Heuss",
+"Free Democratic Party (Germany)"
+],
+[
+"Thomas Jefferson",
+"Democratic-Republican Party (United States)"
+],
+[
+"Tom DeLay",
+"Republican Party (United States)"
+],
+[
+"Trent Lott",
+"Republican Party (United States)"
+],
+[
+"Ulysses S. Grant",
+"Republican Party (United States)"
+],
+[
+"Val\u00e9ry Giscard d'Estaing",
+"Union for French Democracy"
+],
+[
+"Victor G. Atiyeh",
+"Republican Party (United States)"
+],
+[
+"Wilfrid Laurier",
+"Liberal Party of Canada"
+],
+[
+"William Henry Harrison",
+"Whig Party (United States)"
+],
+[
+"William Lyon Mackenzie King",
+"Liberal Party of Canada"
+],
+[
+"William McMahon",
+"Liberal Party of Australia"
+],
+[
+"William Petty, 2nd Earl of Shelburne",
+"Whig"
+],
+[
+"Wojciech Jaruzelski",
+"Polish United Workers' Party"
+],
+[
+"Yasser Arafat",
+"Fatah"
+],
+[
+"Yitzhak Shamir",
+"Likud"
+]
+],
+"test": [
+[
+"Abraham Lincoln",
+"Republican Party (United States)"
+],
+[
+"Alec Douglas-Home",
+"Conservative Party (UK)"
+],
+[
+"Alexander Mackenzie",
+"Liberal Party of Canada"
+],
+[
+"Archibald Primrose, 5th Earl of Rosebery",
+"Liberal Party (UK)"
+],
+[
+"Arthur Wellesley, 1st Duke of Wellington",
+"Tory"
+],
+[
+"Augustus FitzRoy, 3rd Duke of Grafton",
+"Whig"
+],
+[
+"Austin Lane Crothers",
+"Democratic Party (United States)"
+],
+[
+"Barbara Boxer",
+"Democratic Party (United States)"
+],
+[
+"Benjamin Disraeli, 1st Earl of Beaconsfield",
+"Conservative Party (UK)"
+],
+[
+"Benjamin Netanyahu",
+"Likud"
+],
+[
+"Bill Clinton",
+"Democratic Party (United States)"
+],
+[
+"Carlos Salinas",
+"Institutional Revolutionary Party"
+],
+[
+"Charles Watson-Wentworth, 2nd Marquess of Rockingham",
+"Whig"
+],
+[
+"Chester A. Arthur",
+"Republican Party (United States)"
+],
+[
+"Clement Attlee",
+"Labour Party (UK)"
+],
+[
+"David Lloyd George",
+"Liberal Party (UK)"
+],
+[
+"Dianne Feinstein",
+"Democratic Party (United States)"
+],
+[
+"Elizabeth Dole",
+"Republican Party (United States)"
+],
+[
+"Eugene McCarthy",
+"Minnesota Democratic-Farmer-Labor Party"
+],
+[
+"Floyd B. Olson",
+"Minnesota Farmer-Labor Party"
+],
+[
+"Fran\u00e7ois Boziz\u00e9",
+"Independent"
+],
+[
+"Frederick John Robinson, 1st Viscount Goderich",
+"Tory"
+],
+[
+"George Read (1733\u20131798)",
+"Federalist Party (United States)"
+],
+[
+"Gerhard Schr\u00f6der",
+"Social Democratic Party of Germany"
+],
+[
+"G\u00f6ran Persson",
+"Swedish Social Democratic Party"
+],
+[
+"Harold Wilson",
+"Labour Party (UK)"
+],
+[
+"Heinrich L\u00fcbke",
+"Christian Democratic Union (Germany)"
+],
+[
+"Henry Hastings Sibley",
+"Democratic Party (United States)"
+],
+[
+"Hillary Rodham Clinton",
+"Democratic Party (United States)"
+],
+[
+"James Buchanan",
+"Democratic Party (United States)"
+],
+[
+"Jean Chr\u00e9tien",
+"Liberal Party of Canada"
+],
+[
+"Jesse Ventura",
+"Independence Party of Minnesota"
+],
+[
+"Jim Bunning",
+"Republican Party (United States)"
+],
+[
+"Jimmy Carter",
+"Democratic Party (United States)"
+],
+[
+"Joe Biden",
+"Democratic Party (United States)"
+],
+[
+"Joe Clark",
+"Progressive Conservative Party of Canada"
+],
+[
+"John Christian Watson",
+"Australian Labor Party"
+],
+[
+"John E. Sununu",
+"Republican Party (United States)"
+],
+[
+"John F. Kennedy",
+"Democratic Party (United States)"
+],
+[
+"John Glenn",
+"Democratic Party (United States)"
+],
+[
+"John Gorton",
+"Liberal Party of Australia"
+],
+[
+"John Howard",
+"Liberal Party of Australia"
+],
+[
+"John McCain",
+"Republican Party (United States)"
+],
+[
+"John McEwen",
+"National Party of Australia"
+],
+[
+"Jos\u00e9 Luis Rodr\u00edguez Zapatero",
+"Spanish Socialist Workers' Party"
+],
+[
+"Kjell Magne Bondevik",
+"Christian People's Party (Norway)"
+],
+[
+"Lamar Alexander",
+"Republican Party (United States)"
+],
+[
+"Lester B. Pearson",
+"Liberal Party of Canada"
+],
+[
+"Mahmoud Abbas",
+"Fatah"
+],
+[
+"Margaret Thatcher",
+"Conservative Party (UK)"
+],
+[
+"Martin Van Buren",
+"Democratic Party (United States)"
+],
+[
+"Mel Martinez",
+"Republican Party (United States)"
+],
+[
+"Mesud Barzani",
+"Kurdistan Democratic Party"
+],
+[
+"Norm Coleman",
+"Republican Party (United States)"
+],
+[
+"Orrin Hatch",
+"Republican Party (United States)"
+],
+[
+"Patty Murray",
+"Democratic Party (United States)"
+],
+[
+"Paul Douglas",
+"Democratic Party (United States)"
+],
+[
+"Paul Martin",
+"Liberal Party of Canada"
+],
+[
+"Paul Wellstone",
+"Democratic Party (United States)"
+],
+[
+"Phil Gramm",
+"Republican Party (United States)"
+],
+[
+"Pierre S. du Pont, IV",
+"Republican Party (United States)"
+],
+[
+"Robert F. Kennedy",
+"Democratic Party (United States)"
+],
+[
+"Robert Gascoyne-Cecil, 3rd Marquess of Salisbury",
+"Conservative Party (UK)"
+],
+[
+"Ron Wyden",
+"Democratic Party (United States)"
+],
+[
+"Ronald Reagan",
+"Republican Party (United States)"
+],
+[
+"Rudy Perpich",
+"Minnesota Democratic-Farmer-Labor Party"
+],
+[
+"Russ Feingold",
+"Democratic Party (United States)"
+],
+[
+"Spiro Agnew",
+"Republican Party (United States)"
+],
+[
+"Stanley Baldwin",
+"Conservative Party (UK)"
+],
+[
+"Stephen Harper",
+"Conservative Party of Canada"
+],
+[
+"Thomas F. Bayard",
+"Democratic Party (United States)"
+],
+[
+"Vicente Fox",
+"National Action Party (Mexico)"
+],
+[
+"Walter Scheel",
+"Free Democratic Party (Germany)"
+],
+[
+"Warren G. Harding",
+"Republican Party (United States)"
+],
+[
+"Wayne Allard",
+"Republican Party (United States)"
+],
+[
+"William Pitt, 1st Earl of Chatham",
+"Whig"
+],
+[
+"William Wyndham Grenville, 1st Baron Grenville",
+"Whig"
+],
+[
+"Woodrow Wilson",
+"Democratic Party (United States)"
+]
+]
+},
+"director": {
+"tune": [
+[
+"A Double Life",
+"George Cukor"
+],
+[
+"A Hatful of Rain",
+"Fred Zinnemann"
+],
+[
+"A Man for All Seasons",
+"Fred Zinnemann"
+],
+[
+"Adaptation.",
+"Spike Jonze"
+],
+[
+"Aguirre, the Wrath of God",
+"Werner Herzog"
+],
+[
+"Am\u00e9lie",
+"Jean-Pierre Jeunet"
+],
+[
+"Anatomy of a Murder",
+"Otto Preminger"
+],
+[
+"Badlands (film)",
+"Terrence Malick"
+],
+[
+"Ball of Fire",
+"Howard Hawks"
+],
+[
+"Billion-Dollar Brain",
+"Ken Russell"
+],
+[
+"Billy Liar",
+"John Schlesinger"
+],
+[
+"Bound (film)",
+"Wachowski brothers"
+],
+[
+"Bride of Frankenstein",
+"James Whale"
+],
+[
+"Bring Me the Head of Alfredo Garcia",
+"Sam Peckinpah"
+],
+[
+"Broken Blossoms",
+"D. W. Griffith"
+],
+[
+"Dancer in the Dark",
+"Lars von Trier"
+],
+[
+"Days of Wine and Roses (film)",
+"Blake Edwards"
+],
+[
+"Dead Man",
+"Jim Jarmusch"
+],
+[
+"Dead Man Walking",
+"Tim Robbins"
+],
+[
+"Death Becomes Her",
+"Robert Zemeckis"
+],
+[
+"Der Amerikanische Freund",
+"Wim Wenders"
+],
+[
+"Dirty Harry",
+"Don Siegel"
+],
+[
+"Do the Right Thing",
+"Spike Lee"
+],
+[
+"Drugstore Cowboy",
+"Gus Van Sant"
+],
+[
+"Duck Soup",
+"Leo McCarey"
+],
+[
+"Edward Scissorhands",
+"Tim Burton"
+],
+[
+"Empire of the Sun",
+"Steven Spielberg"
+],
+[
+"Forrest Gump",
+"Robert Zemeckis"
+],
+[
+"From Here to Eternity",
+"Fred Zinnemann"
+],
+[
+"Gangs of New York",
+"Martin Scorsese"
+],
+[
+"Gentleman's Agreement",
+"Elia Kazan"
+],
+[
+"Giant (film)",
+"George Stevens"
+],
+[
+"Good Morning, Vietnam",
+"Barry Levinson"
+],
+[
+"Gunga Din",
+"George Stevens"
+],
+[
+"Halloween (film)",
+"John Carpenter"
+],
+[
+"His Girl Friday",
+"Howard Hawks"
+],
+[
+"Home Alone",
+"Chris Columbus"
+],
+[
+"How Green Was My Valley",
+"John Ford"
+],
+[
+"Intolerance (film)",
+"D. W. Griffith"
+],
+[
+"Koyaanisqatsi",
+"Godfrey Reggio"
+],
+[
+"Marathon Man",
+"John Schlesinger"
+],
+[
+"Miracle on 34th Street",
+"George Seaton"
+],
+[
+"Mona Lisa (film)",
+"Neil Jordan"
+],
+[
+"My Darling Clementine",
+"John Ford"
+],
+[
+"My Neighbor Totoro",
+"Hayao Miyazaki"
+],
+[
+"Nicholas and Alexandra",
+"Franklin Schaffner"
+],
+[
+"Now, Voyager",
+"Irving Rapper"
+],
+[
+"O Brother, Where Art Thou?",
+"Joel and Ethan Coen"
+],
+[
+"Ocean's Eleven (1960 film)",
+"Lewis Milestone"
+],
+[
+"On the Beach",
+"Stanley Kramer"
+],
+[
+"Ride the High Country",
+"Sam Peckinpah"
+],
+[
+"Ronin (film)",
+"John Frankenheimer"
+],
+[
+"Seven Days in May",
+"John Frankenheimer"
+],
+[
+"Silkwood",
+"Mike Nichols"
+],
+[
+"Straw Dogs",
+"Sam Peckinpah"
+],
+[
+"THX 1138",
+"George Lucas"
+],
+[
+"The Adventures of Baron Munchausen",
+"Terry Gilliam"
+],
+[
+"The Big Blue",
+"Luc Besson"
+],
+[
+"The Birdcage",
+"Mike Nichols"
+],
+[
+"The Collector",
+"William Wyler"
+],
+[
+"The Last Emperor",
+"Bernardo Bertolucci"
+],
+[
+"The Lord of the Rings: The Fellowship of the Ring (film)",
+"Peter Jackson"
+],
+[
+"The Lost Weekend",
+"Billy Wilder"
+],
+[
+"The Man Who Fell to Earth",
+"Nicolas Roeg"
+],
+[
+"The Man with the Golden Arm",
+"Otto Preminger"
+],
+[
+"The Manchurian Candidate",
+"John Frankenheimer"
+],
+[
+"The Mummy (1999 film)",
+"Stephen Sommers"
+],
+[
+"The Outlaw Josey Wales",
+"Clint Eastwood"
+],
+[
+"The Passion of the Christ",
+"Mel Gibson"
+],
+[
+"The Rainmaker (1997 film)",
+"Francis Ford Coppola"
+],
+[
+"The Ten Commandments (1956 film)",
+"Cecil B. DeMille"
+],
+[
+"Thelma and Louise",
+"Ridley Scott"
+],
+[
+"To Die For",
+"Gus Van Sant"
+],
+[
+"Total Recall (film)",
+"Paul Verhoeven"
+],
+[
+"Triumph of the Will",
+"Leni Riefenstahl"
+],
+[
+"Troy (film)",
+"Wolfgang Petersen"
+],
+[
+"Wall Street (film)",
+"Oliver Stone"
+],
+[
+"Willow (film)",
+"Ron Howard"
+],
+[
+"Witness for the Prosecution",
+"Billy Wilder"
+],
+[
+"Woman of the Year",
+"George Stevens"
+],
+[
+"Z\u00e9ro de Conduite",
+"Jean Vigo"
+]
+],
+"test": [
+[
+"8\u00bd",
+"Federico Fellini"
+],
+[
+"A Brief History of Time",
+"Errol Morris"
+],
+[
+"A Few Good Men",
+"Rob Reiner"
+],
+[
+"Airport (film)",
+"George Seaton"
+],
+[
+"All That Heaven Allows",
+"Douglas Sirk"
+],
+[
+"America, America",
+"Elia Kazan"
+],
+[
+"Apollo 13 (film)",
+"Ron Howard"
+],
+[
+"Back to the Future Part II",
+"Robert Zemeckis"
+],
+[
+"Back to the Future Part III",
+"Robert Zemeckis"
+],
+[
+"Beetlejuice",
+"Tim Burton"
+],
+[
+"Blow (film)",
+"Ted Demme"
+],
+[
+"Carmen Jones",
+"Otto Preminger"
+],
+[
+"Cast Away",
+"Robert Zemeckis"
+],
+[
+"Castle in the Sky",
+"Hayao Miyazaki"
+],
+[
+"Coal Black and de Sebben Dwarfs",
+"Bob Clampett"
+],
+[
+"Darling (film)",
+"John Schlesinger"
+],
+[
+"Dead End",
+"William Wyler"
+],
+[
+"Death in Venice",
+"Luchino Visconti"
+],
+[
+"Debbie Does Dallas",
+"Jim Clark"
+],
+[
+"Detective Story",
+"William Wyler"
+],
+[
+"Duel (film)",
+"Steven Spielberg"
+],
+[
+"Duel in the Sun",
+"King Vidor"
+],
+[
+"Escape from New York",
+"John Carpenter"
+],
+[
+"Forty-Ninth Parallel",
+"Michael Latham Powell"
+],
+[
+"Freaks",
+"Tod Browning"
+],
+[
+"Hellraiser",
+"Clive Barker"
+],
+[
+"Home Alone 2: Lost in New York",
+"Chris Columbus"
+],
+[
+"Jerry Maguire",
+"Cameron Crowe"
+],
+[
+"Jungle Fever",
+"Spike Lee"
+],
+[
+"Kill Bill",
+"Quentin Tarantino"
+],
+[
+"Life Is Beautiful",
+"Roberto Benigni"
+],
+[
+"Lost Horizon (film)",
+"Frank Capra"
+],
+[
+"L\u00e9on",
+"Luc Besson"
+],
+[
+"Mean Streets",
+"Martin Scorsese"
+],
+[
+"Michael Collins (film)",
+"Neil Jordan"
+],
+[
+"Mrs. Miniver",
+"William Wyler"
+],
+[
+"Of Mice and Men (1939 film)",
+"Lewis Milestone"
+],
+[
+"Oh! What a Lovely War",
+"Richard Attenborough"
+],
+[
+"Oklahoma!",
+"Fred Zinnemann"
+],
+[
+"Princess Mononoke",
+"Hayao Miyazaki"
+],
+[
+"Prizzi's Honor",
+"John Huston"
+],
+[
+"Quiz Show",
+"Robert Redford"
+],
+[
+"Quo Vadis (1951 film)",
+"Mervyn LeRoy"
+],
+[
+"Ragtime (film)",
+"Milo\u0161 Forman"
+],
+[
+"Red Beard",
+"Akira Kurosawa"
+],
+[
+"Reds",
+"Warren Beatty"
+],
+[
+"Repo Man",
+"Alex Cox"
+],
+[
+"Roger & Me",
+"Michael Moore"
+],
+[
+"Scarface (1932 film)",
+"Howard Hawks"
+],
+[
+"Sleepy Hollow (film)",
+"Tim Burton"
+],
+[
+"Sling Blade",
+"Billy Bob Thornton"
+],
+[
+"Stalag 17",
+"Billy Wilder"
+],
+[
+"Star Wars Episode II: Attack of the Clones",
+"George Lucas"
+],
+[
+"Star Wars Episode III: Revenge of the Sith",
+"George Lucas"
+],
+[
+"Star Wars Episode IV: A New Hope",
+"George Lucas"
+],
+[
+"Sweet and Lowdown",
+"Woody Allen"
+],
+[
+"The Apostle",
+"Robert Duvall"
+],
+[
+"The Bank Dick",
+"Edward F. Cline"
+],
+[
+"The Big Country",
+"William Wyler"
+],
+[
+"The Color of Money",
+"Martin Scorsese"
+],
+[
+"The Crying Game",
+"Neil Jordan"
+],
+[
+"The Day After",
+"Nicholas Meyer"
+],
+[
+"The Day of the Jackal",
+"Fred Zinnemann"
+],
+[
+"The Day the Earth Stood Still",
+"Robert Wise"
+],
+[
+"The Defiant Ones",
+"Stanley Kramer"
+],
+[
+"The Diary of Anne Frank (film)",
+"George Stevens"
+],
+[
+"The Godfather Part III",
+"Francis Ford Coppola"
+],
+[
+"The Ice Storm",
+"Ang Lee"
+],
+[
+"The Insider (film)",
+"Michael Mann (film director)"
+],
+[
+"The Last Temptation of Christ",
+"Martin Scorsese"
+],
+[
+"The Letter (1940 film)",
+"William Wyler"
+],
+[
+"The Long Voyage Home",
+"John Ford"
+],
+[
+"The Mask of Dimitrios",
+"Jean Negulesco"
+],
+[
+"The People vs. Larry Flynt",
+"Milo\u0161 Forman"
+],
+[
+"The Producers (1968 film)",
+"Mel Brooks"
+],
+[
+"The Sand Pebbles",
+"Robert Wise"
+],
+[
+"The Sweet Hereafter",
+"Atom Egoyan"
+],
+[
+"The Thin Red Line (1998 film)",
+"Terrence Malick"
+],
+[
+"The Yearling",
+"Clarence Brown"
+],
+[
+"To Be or Not to Be (1942 film)",
+"Ernst Lubitsch"
+],
+[
+"To Sir, with Love",
+"James Clavell"
+],
+[
+"Vanilla Sky",
+"Cameron Crowe"
+],
+[
+"Victor/Victoria",
+"Blake Edwards"
+],
+[
+"Viva Zapata!",
+"Elia Kazan"
+],
+[
+"Women in Love (film)",
+"Ken Russell"
+],
+[
+"You Can't Take It with You",
+"Frank Capra"
+]
+]
+}
+}

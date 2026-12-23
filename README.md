@@ -6,7 +6,8 @@ machine-authored integer expressions (written by integer program synthesis, each
 
 ```
 cc -O2 -fwrapv -o lawi lawi.c
-printf 'ASK\tcountry\tParis\n' | ./lawi store.wrs addons/*.law
+printf 'ASK\tborough\tCamden Town\n' | ./lawi store.wrs addons/*.law
+# London Borough of Camden  [path: Camden Town -borough-> London Borough of Camden; code 407]
 ```
 
 For `ASK skill X`, the engine collects X's candidates: the pages X links to and the pages named in X's infobox. It gives
